@@ -1,6 +1,8 @@
 
 # 🍜 Strong Noodle Labs
 
+IN DEVELOPMENT : CHECK BACK SOON!
+
 **High-Performance Time-Series Analytics & Machine Learning Microservices.**
 
 We build sub-millisecond, compiled Rust APIs to replace slow, resource-heavy Python time-series stacks. Engineered with SIMD acceleration (`AVX2`/`FMA`), zero-allocation hot paths (`mimalloc`), and blocking-task thread isolation, our microservices deliver enterprise-grade performance at low hosting costs.
