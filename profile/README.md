@@ -26,4 +26,4 @@ An automated, sub-millisecond time-series forecasting API designed for retail de
 - **Marketplace Gateway:** RapidAPI
 
 ---
-*For support or enterprise deployment inquiries, contact `dev@strongnoodle.io`.*
+*For support or enterprise deployment inquiries, contact `strongnoodlebiz@gmail.com`.*
